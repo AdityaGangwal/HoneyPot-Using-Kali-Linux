@@ -1,0 +1,247 @@
+The following Kali Linux commands were used during the development, testing, and analysis of the SSH Honeypot project.
+
+## Network Information
+
+```bash
+ip addr
+hostname -I
+ip route
+ifconfig
+ip link
+```
+
+## Connectivity Testing
+
+```bash
+ping <target_ip>
+```
+
+Example:
+
+```bash
+ping 10.95.200.185
+```
+
+---
+
+## Connect to Honeypot
+
+### Netcat
+
+```bash
+nc <target_ip> 2222
+```
+
+### Telnet
+
+```bash
+telnet <target_ip> 2222
+```
+
+---
+
+## Network Scanning
+
+### Scan Specific Port
+
+```bash
+nmap -p 2222 <target_ip>
+```
+
+### Service Detection
+
+```bash
+nmap -sV -p 2222 <target_ip>
+```
+
+### Aggressive Scan
+
+```bash
+nmap -A <target_ip>
+```
+
+---
+
+## Package Management
+
+Update Packages
+
+```bash
+sudo apt update
+```
+
+Upgrade Packages
+
+```bash
+sudo apt upgrade
+```
+
+Install Python
+
+```bash
+sudo apt install python3
+```
+
+Install Pip
+
+```bash
+sudo apt install python3-pip
+```
+
+Install Python Dependencies
+
+```bash
+pip3 install flask paramiko pandas requests
+```
+
+---
+
+## Wordlist Management
+
+List Wordlists
+
+```bash
+ls /usr/share/wordlists/
+```
+
+Extract RockYou Password List
+
+```bash
+sudo gunzip /usr/share/wordlists/rockyou.txt.gz
+```
+
+Locate Password List
+
+```bash
+find / -name rockyou.txt
+```
+
+---
+
+## Running the Project
+
+Run Honeypot
+
+```bash
+python3 app.py
+```
+
+Run Brute Force Simulator
+
+```bash
+python3 attacker.py
+```
+
+---
+
+## Monitoring Logs
+
+Display Log File
+
+```bash
+cat logs.txt
+```
+
+Live Log Monitoring
+
+```bash
+tail -f logs.txt
+```
+
+---
+
+## System Monitoring
+
+View Running Processes
+
+```bash
+ps aux
+```
+
+Monitor CPU & Memory
+
+```bash
+top
+```
+
+or
+
+```bash
+htop
+```
+
+---
+
+## Network Services
+
+View Listening Ports
+
+```bash
+ss -tulpn
+```
+
+or
+
+```bash
+netstat -tuln
+```
+
+---
+
+## File & Directory Operations
+
+Current Directory
+
+```bash
+pwd
+```
+
+List Files
+
+```bash
+ls -la
+```
+
+Create Project Directory
+
+```bash
+mkdir Honeypot
+cd Honeypot
+```
+
+---
+
+## Process Management
+
+Terminate a Process
+
+```bash
+kill <PID>
+```
+
+---
+
+## Network Speed Test
+
+```bash
+speedtest-cli
+```
+
+---
+
+# Commands Used During This Project
+
+```bash
+ip addr
+ping <target_ip>
+nc <target_ip> 2222
+telnet <target_ip> 2222
+nmap -sV -p 2222 <target_ip>
+python3 app.py
+python3 attacker.py
+cat logs.txt
+tail -f logs.txt
+sudo apt update
+sudo apt upgrade
+sudo gunzip /usr/share/wordlists/rockyou.txt.gz
+```
